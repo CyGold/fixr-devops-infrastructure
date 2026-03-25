@@ -12,6 +12,8 @@ FIXR is a capstone project — a digital repair marketplace that connects consum
 ---
 
 ## What I built
+<img width="855" height="1400" alt="fixr-architecture" src="https://github.com/user-attachments/assets/15f07bd4-859a-4bbd-93a1-fe637813352e" />
+
 
 | Area | What I did |
 |---|---|
